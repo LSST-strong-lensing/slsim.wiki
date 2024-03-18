@@ -26,7 +26,7 @@ This page tracks the completed tasks, tasks under progress, tasks under to do li
 4. Plots
    * Creating plot montage of random lenses  from lens class.
    * Different plotting functions for different scenario
-5. LSST science pipeline module:[PR](https://github.com/LSST-strong-lensing/sim-pipeline/pull/41)
+5. LSST science pipeline module: [PR](https://github.com/LSST-strong-lensing/sim-pipeline/pull/41)
    * DP0.2 coadd image cutout
    * Extraction of PSF from coadd cutout
    * Convolution of simulated image
@@ -41,5 +41,29 @@ This page tracks the completed tasks, tasks under progress, tasks under to do li
    * Injection of variable lenses to dp0 time series images
    * Agn intrinsic variability tutorial
    * Supernova model sims
+7. Refactoring of some naming conventions and base classes: [PR](https://github.com/LSST-strong-lensing/sim-pipeline/pull/31)
+8. Allowed different astropy cosmologies in the generation of galaxy population: [PR](https://github.com/LSST-strong-lensing/sim-pipeline/pull/73)
+9. Skeleton for point source: [PR](https://github.com/LSST-strong-lensing/sim-pipeline/pull/72)
+   * Variability class is created: This class manages variability of a source.
+   * Quasar_catalog folder (here one can put code to generate realistic point source. eg: agn, currently it has a fake quasar catalog generator)  and Quasar class are created.
+   * Created a source class which deals with the individual source. This class handles all the source related tasks which are intrinsic to source. This function calls the Variability class to determine variable magnitude of the source.
+   * Added a function in the image simulation module to get point source image properties  from lens class.
+   * Added a coordinate system function. Users can define their coordinate through this function and use it for image simulation.
+   * Static and variable point source image simulation: this function is in image simulation module
+10. Renamed sim-pipeline to slsim.
+11. Pypi release
+    * Pypi project repository
+    * Release after renaming
+12. lsst  science pipeline for dp0.2 time series images: [PR](https://github.com/LSST-strong-lensing/slsim/pull/88)
+    * Query visit information for each visits.
+    * Create data_ids, visit_ids, and get date and time for each visit before querying single exposure images for it
+    * Query desired single exposure images based on (b) and create cutouts from single exposures with correct coordinates.
+    * Create a time series dp0.2 images from this. 
+    * Extract single-epoch PSF and noise/exposure time and add them to simulated lenses.
+    * Document notebook and write definitions in pipeline.
+13. Exposure times or weight map for Poisson noise estimates  for coadd.
+14. Class for point source plus extended host: [PR](https://github.com/LSST-strong-lensing/slsim/pull/95)
+15. Skeleton for supernovae lens population
+16. Variability with interpolation
 
 
