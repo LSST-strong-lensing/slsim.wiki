@@ -1,7 +1,7 @@
 Welcome to the slsim progress tracker!
 
 slsim is under development. Currently it has 10 contributers and we welcome everyone who wants to contribute.
-This page tracks the completed tasks, tasks under progress, tasks under to do list, and suggested tasks. slsim diagram and structure is given below:
+This page tracks the completed tasks, tasks under progress, tasks under to do list, and suggested tasks. slsim diagram and structure are given below:
 
 ![](https://github.com/LSST-strong-lensing/slsim/assets/51140042/521a2584-90f7-4add-b85e-53ca540c2920)
 ## slsim structure:
