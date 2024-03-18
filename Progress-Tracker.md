@@ -65,5 +65,54 @@ This page tracks the completed tasks, tasks under progress, tasks under to do li
 14. Class for point source plus extended host: [PR](https://github.com/LSST-strong-lensing/slsim/pull/95)
 15. Skeleton for supernovae lens population
 16. Variability with interpolation
+17. Supernovae class: [PR](https://github.com/LSST-strong-lensing/slsim/pull/93)
+
+## Tasks under progress:
+1. AGN source class (Misha)
+2. Line of sight structure (TZ): [PR](https://github.com/LSST-strong-lensing/sim-pipeline/pull/64)
+3. Pasting OM10 lensed AGNs on host galaxies drawn from CosmoDC2 data (Padma)
+4. Astropy table output of lens sample (Saketh)
+5. Make testing faster
+   * Remove SkyPy Pipeline from testing where not necessary
+   * Cut area in SkyPy Pipeline where it needs to be generated
+6. COOLEST interface
+7. Opsim integration (Nikki PR)
+   * Compare magnitude zero point from opsim and dp0 data.
+8. Supernovae image simulation with the data provided by Justin and Nikki.
+   * With Ana, find ways to inject catalogues of host galaxies+SNe (no light curve)
+9. Alma PR on coadd production under selective single exposures (seeing optimized)
+10. Quasar variability model (Henry Best)
+    * Make sure units and band pass filters are being set
+11. Update SkyPy configuration for double-Schechter red galaxies
+    * Make comparison plots/notebook of source and deflector populations (luminosity/mass functions in redshift bins)
+
+## Tasks todo:
+1. Integration with Molet:
+   * Provide API for observed magnified and time-corrected magnitudes of point source
+   * Generate high-res image from COOLEST file
+   * GOAL: test codes against the time series challenge
+2. Validate SLSim images with dp0 images.
+   * Test a single galaxy (not lensing) to see that for same magnitude, the noise properties match on coadd images
+   * Test a single galaxy (not lensing) to see that for same magnitude, the noise properties match on single exposure
+   * Generate single exposures with SLSim -> make coadd with LSST pipeline (Alma) -> check resulting coadd image with direct SLSim coadd
+3. How to set the time of a supernova explosion?
+4. Whether time is in physical time or observed apparent time?
+5. Pasting lensed sources on existing galaxies as deflectors
+   * This is needed to allow slsim lenses to be placed in realistic local and line of sight DC2 environments
+   * Routines for specific galaxy in DC2 to inject lensed source
+   * Interface to draw deflector mass from deflector light
+6. Connecting SLSim with DESC-Roman image simulation.
+
+## Suggested tasks:
+1. Querying massive elliptical galaxies as deflectors from DP0
+   * query galaxies with selection cut (massive elliptical galaxies)
+   * Find description of generating/assigning deflector model
+2. Testing deflector and source galaxy population (SkyPy vs DP0)
+   * Update to new yaml file with double Schechter function
+   * Compare distributions with either literature or DP0 (or are there scripts of the luminosity functions in DP0)
+If anyone feels the necessity of adding any feature in the slsim other than above listed tasks, please feel free to add them in the suggested tasks. 
+
+ 
+
 
 
