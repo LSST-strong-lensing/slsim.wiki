@@ -110,6 +110,7 @@ This page tracks the completed tasks, tasks under progress, tasks under to do li
 2. Testing deflector and source galaxy population (SkyPy vs DP0)
    * Update to new yaml file with double Schechter function
    * Compare distributions with either literature or DP0 (or are there scripts of the luminosity functions in DP0)
+
 If anyone feels the necessity of adding any feature in the slsim other than above listed tasks, please feel free to add them in the suggested tasks. 
 
  
